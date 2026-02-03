@@ -1,0 +1,276 @@
+.app-layout {
+  display: flex;
+  height: 100vh;
+}
+/* Example styles for smaller versions of the logo and logout image */
+.logo-small {
+  width: 80px;
+  height: auto;
+}
+
+/* .logo-big {
+  width: 130px;
+  height: 50px;
+} */
+
+.logo-big {
+  width: 50px;
+  height: 50px;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full height of the viewport */
+  overflow: auto; /* Allow scrolling if necessary */
+  width: 300px; /* You can adjust the sidebar width as needed */
+  flex-shrink: 0; /* Prevent the sidebar from shrinking when the body expands */
+}
+.menu-container {
+  font-size: 14px; /* Adjust font size */
+  line-height: 1.2; /* Reduce the spacing between lines */
+}
+
+.menu-container .submenu,
+.menu-container .menu-item {
+  padding: 5px 10px; /* Reduce padding inside each menu item */
+  margin: 2px 0; /* Minimize vertical spacing between menu items */
+}
+
+.menu-container .submenu-label {
+  padding: 5px 10px; /* Decrease padding for submenu labels */
+}
+
+
+
+.main-content {
+  width: 83%;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Ensure the body takes up the remaining space */
+  overflow-x: auto; /* Allow horizontal scrolling if the content overflows */
+}
+.menu-icon {
+  margin-right: 8px; /* Adjust spacing between icon and title */
+  display: inline-flex;
+  align-items: center;
+}
+
+.menu-title {
+  display: inline-flex;
+  align-items: center;
+}
+
+
+/* Sidebar Header */
+.sidebar-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px; /* Adjust the height as needed */
+  background-color: white; /* Optional: background color */
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Ensures the header stays above other content */
+  border-bottom: 1px solid #ddd; /* Adds a bottom border */
+}
+
+/* Top Navbar */
+.top-navbar {
+  /* width:100% !important; */
+  height: 60px; /* Same height as sidebar header */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px; /* Optional: padding for better spacing */
+  background-color: #fff; /* Optional: background color */
+  border-bottom: 1px solid #ddd; /* Optional: bottom border for separation */
+}
+
+/* Navbar Title */
+.navbar-title {
+  font-size: 20px;
+  /* font-weight: bold; */
+  margin-left: 10px;
+}
+/* Optional: Adjust spacing inside Navbar to center elements properly */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  padding-left: 10px; /* Adjust padding between icons */
+  padding-right: 10px; /* Adjust padding between icons */
+}
+
+
+.navbar-icons .MuiSvgIcon-root {
+  cursor: pointer;
+  margin: 0 10px;
+  color: #fff; /* Ensures icon visibility on red background */
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+
+.logo-small {
+  max-width: 40px; /* Adjust logo size when collapsed */
+  height: auto;
+}
+
+h2 {
+  font-size: 18px;
+  margin-left: 10px; /* Space between logo and text */
+  font-family: var(--bs-body-font-family) !important
+}
+
+button.collapse-button {
+  background: none;
+  border: none;
+  color: #050505;
+  font-size: 20px;
+  margin-left: auto;
+  cursor: pointer;
+}
+button.collapse-button {
+  background: none;
+  border: none;
+  color: #050505;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: auto; /* Aligns button to the end of the header */
+}
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  transition: #e0f3f3 0.3s, font-weight 0.3s;
+  overflow:hidden;
+  white-space:nowrap;
+  /* background-color: #e0f3f3; */
+  
+}
+
+.icon-style {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+/* Regular Sidebar Item */
+.sidebar-item, .submenu-item, .child-menu-item {
+  color: #666666 ; /* Default color */
+ 
+}
+/* Child menu item styling */
+.child-menu-item {
+  display: flex !important;
+  align-items: center !important;
+  height: 30px !important; /* Adjust height to auto */
+  text-decoration: none !important;
+  padding-right: 20px !important;
+  overflow: visible !important; /* Ensure overflow is visible */
+  scroll-behavior: none !important;
+}
+
+/* Submenu container styling */
+.ps-submenu-content.ps-open {
+  height: auto !important; /* Ensure the height is auto */
+  overflow: visible !important; /* Ensure overflow is visible */
+}
+.ps-menu-button:hover {
+  background-color: transparent !important; /* Override library styles */
+}
+.css-16jesut > .ps-menu-button {
+  background-color: #e0f3f3 !important;
+  display: flex !important;
+  align-items: center !important;
+  height: 30px !important;
+   border: 1px !important;
+  border-radius: 10px !important;
+  padding: 15px !important;
+  margin: 15px 14px 0 14px !important;/* Left & Right margin */
+}
+
+
+
+/* Submenu Item Styles */
+.submenu-item {
+  /* font-weight: bold; */
+  color: black;
+  transition: color 0.3s, font-weight 0.3s;
+  /* font-size: 12px; */
+  /* font-family: var(--bs-body-font-family) !important */
+}
+
+
+
+
+.bullet-style {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Space between bullet and text */
+}
+
+.bullet-style::before {
+  content: "•"; /* Add a bullet character */
+  color: #666666 ; /* Set bullet color */
+  font-size: 2rem; /* Adjust bullet size */
+}
+
+.sidebar-footer {
+  margin-top: auto; /* Pushes the logout section to the bottom */
+  padding: 10px;
+  text-align: center;
+}
+
+.logout-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Adjust spacing between icon and text */
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 280px; /* This will push it to the bottom */
+}
+
+.logout-text {
+  font-size: 16px;
+  font-weight: bold;
+  font-family: var(--bs-body-font-family) !important
+}
+
+
+
+.company-name {
+  color: black; /* Set text color to black */
+  font-weight: bold;
+  margin-top: 10px;
+  font-family: var(--bs-body-font-family) !important
+}
+
+/* Custom class to change icon color */
+.nav-icon-black {
+  color: black; /* Sets icon color to black */
+}
+.css-12w9als {
+  white-space:inherit !important;
+}
+
+
+.default-menu {
+  color: #666666;
+}
+.sidebar-item.active {
+  color: #164db2 !important;
+}
+
+.child-menu-item.active {
+  color:  #164db2 !important;
+}
+
+.active-menu {
+  color: #164db2 !important;
+  /* font-weight: bold !important; */
+  /* background-color: #f0f8ff; */
+}

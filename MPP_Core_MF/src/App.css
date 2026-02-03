@@ -1,0 +1,630 @@
+
+/* Base container for layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.container {
+  max-width: 100%  ;
+
+  /* margin-left: 18%; */
+}
+.Navsearch {
+  width: 300px !important;
+  margin-top: 7px !important;
+  margin-right: 10px !important;
+}
+.Mobilevie {
+  width: 100% !important;
+  overflow-y: scroll !important;
+  height: -webkit-fill-available !important;
+}
+.Helpsidebar {
+  margin-left: -30% !important;
+  /* position: relative !important;
+ margin-top: -30%; */
+}
+.notifications .container {
+  border: 1px solid rgba(100, 100, 100, 0.4) !important;
+  width: 315px !important;
+  font-size: 12px !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25) !important;
+  position: absolute !important;
+  z-index: 1 !important;
+  background-color: white !important;
+  /* margin-left: 80% !important; */
+}
+
+@media only screen and (max-width: 767px) {
+  .Mobilevie {
+    width: 100% !important;
+    position: absolute !important;
+    overflow-y: scroll !important;
+    height: -webkit-fill-available !important;
+  }
+  #header {
+    width: 100% !important;
+    position: revert !important;
+  }
+  .Navsearch {
+    width: 200px !important;
+    margin-top: 7px !important;
+    margin-right: 10px !important;
+  }
+  .imagelogo {
+    height: 50px !important;
+    margin-top: -18px !important;
+    margin-left: -10% !important;
+    margin-bottom: -15px !important;
+  }
+  .navigation {
+    margin-left: 0% !important;
+    width: 100% !important;
+  }
+
+  .Dispaly {
+    display: none !important;
+  }
+  #header .pro-sidebar {
+    height: auto !important;
+  }
+  .justify-content-end {
+    justify-content: flex-start !important;
+  }
+  .scrollable-container {
+    max-height: 59vh !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+  .modal-backdrop {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 1050 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: #000 !important;
+  }
+
+  .notifications .container {
+    border: 1px solid rgba(100, 100, 100, 0.4) !important ;
+    width: 300px !important;
+    font-size: 12px !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25) !important;
+    position: absolute !important;
+    z-index: 1 !important;
+    background-color: white !important;
+    margin-left: 40% !important;
+  }
+  .Helpsidebar {
+    margin-left: -100% !important;
+    position: relative !important;
+    margin-top: -25% !important;
+  }
+}
+
+@media only screen and (min-width: 767px) {
+  .Displaymenu {
+    display: none !important;
+  }
+}
+
+#header .pro-sidebar {
+  height: auto !important;
+}
+#header {
+  position: absolute !important;
+}
+
+.chk {
+  margin-top: 12px !important;
+  margin-left: 5% !important;
+  height: 20px !important;
+  width: 20px !important;
+}
+.chk1 {
+  margin-top: 12px !important;
+  /* margin-left: 5% !important; */
+  height: 20px !important;
+  width: 20px !important;
+}
+.dataTables_filter {
+  float: left !important;
+}
+.dataTables_length {
+  float: right !important;
+}
+.App-logo {
+  height: 40vmin !important;
+  pointer-events: none !important;
+}
+.lblHdrclass {
+  font-weight: 400 !important;
+}
+.lblmainHdrclass {
+  font-weight: 600 !important;
+}
+/* .lblval{
+    color: black !important;
+     } */
+.lblclass {
+  margin-top: 7px !important;
+}
+
+.modal-header {
+  background-color: #e0f3f3 !important;
+  color: white !important;
+}
+.required:after {
+  content: " *" !important;
+  color: red !important;
+  font-size: 20px !important;
+}
+.requiredlongtxt:after {
+  content: "*" !important;
+  color: red !important;
+  font-size: 20px !important;
+  margin-left: 2px !important;
+}
+.clsbutton {
+  font-size: 25px !important;
+  font: 25px !important;
+  background-color: none !important;
+  border: none !important;
+  size: 114px !important;
+  font-weight: 500 !important;
+  color: white !important;
+  background-color: transparent !important;
+}
+.ButtonCls {
+  text-align: center !important;
+  width: 100% !important;
+  margin-top: 6% !important;
+  margin-bottom: 6% !important;   
+}
+.AddButtonCls {
+  font-size: 50px !important;
+  padding-bottom: 0px !important;
+  padding-top: 0px !important;
+  text-align: center !important;
+  width: 100% !important;
+  /* margin-top: 6%;
+  margin-bottom: 6%; */
+}
+.rmsc .gray {
+  color: #111 !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear  !important;
+  }
+}
+
+.App-header {
+  background-color: #282c34  !important;
+  min-height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: calc(10px + 2vmin) !important;
+  color: white !important;
+}
+h3 {
+  /* text-align: center; */
+  margin-top: 7% !important;
+  margin-left: 15px !important;
+  /* margin-bottom: 2% !important; */
+}
+.App-link {
+  color: #61dafb !important;
+}
+.editiconclr {
+  color: blue !important;
+}
+.deleteiconclr {
+  color: red  !important;
+}
+/* .navbar .nav-item a{
+  color: white !important;
+} */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg) !important;
+  }
+  to {
+    transform: rotate(360deg) !important;
+  }
+}
+
+/* For Validations */
+
+.formDiv {
+  padding: 21px !important;
+  border-radius: 5px !important;
+  background-color: #f2f2f2 !important;
+}
+
+input[type="text"],
+select {
+  padding: 8px 12px !important;
+}
+.inputcls {
+  width: 130% ;
+  padding: 5px 5px !important;
+  /* margin: 8px 0;     */
+  display: inline-block !important;
+  border: 2px solid #e9ecef !important;
+  border-radius: 4px !important;
+  box-sizing: border-box !important;
+}
+
+input[type="submit"] {
+  width: 100% !important;
+  background-color: #4caf50 !important;
+  color: white !important;
+  padding: 14px 20px !important;
+  margin: 8px 0 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049 !important;
+}
+.showError {
+  border-color: #a94442 !important;
+  color: #a94442 !important;
+  margin-bottom: 15px !important;
+}
+.validationerror {
+  color: red !important;
+  padding-bottom: 10 !important;
+  font-weight: 500 !important;
+}
+.containers {
+  margin-bottom: 5% !important;
+}
+/* .addbtn {
+  width: 80px !important;
+} */
+.addbtn {
+  white-space: nowrap;      /* Prevents multi-line text */
+  overflow: hidden;         /* Optional: hides overflow */
+  text-overflow: ellipsis;  /* Optional: adds "..." if text too long */
+  padding: 6px 12px;         /* Maintain consistent height */
+  height: auto;             /* Allow button to size properly */
+  max-width: 100%;          /* Prevents it from overflowing container */
+  line-height: 1.5;         /* Ensure readable text */
+}
+
+.sc-dkzDqf {
+  max-height: 500px !important;
+  font-size: medium   !important;
+  background-color: #80808040 !important;
+  /* color: white !important; */
+  background-color: white !important;
+  color: black !important;
+  font-size: medium !important;
+  font-weight: bold !important;
+}
+
+.sc-hKMtZM {
+  font-size: medium !important;
+}
+
+.sc-fLlhyt {
+  border: 3px solid e9ecef !important;
+}
+/* .jxflYm {  */
+.sc-iIPllB {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: black !important;
+}
+
+.sc-dIouRR {
+  border: #e9ecef !important;
+  width: 70% !important;
+  /* padding: 4px 16px 4px 2px !important; */
+}
+
+.ccyWiP svg,
+.gnaqej svg {
+  height: 46px !important;
+}
+
+.sc-cxabCf {
+  /* border: 2px solid #e9ecef !important; */
+  width: 150px !important;
+  height: 31px !important;
+  /* margin-left: -15px; */
+  /* width: 150px !important; */
+}
+.collapsedsidebar {
+  width: 5% !important;
+}
+/* .dropdown{
+    display: block;
+  } */
+.jIAEGw div:first-child {
+  /* white-space: normal; */
+  /* overflow: hidden; */
+  text-overflow: ellipsis !important;
+}
+.singleChip {
+  font-size: medium !important;
+}
+/* .bMgaAx div:first-child {
+    white-space: normal !important;
+  } */
+.exeTypecls {
+  border-top: none  !important;
+  border-left: none   !important;
+  border-right: none  !important;
+  border-bottom: 2px solid black  !important;
+  width: 40% !important;
+}
+
+.eUeqdG {
+  max-height: 500px !important;
+  overflow: auto !important;
+  white-space: normal !important;
+  text-overflow: ellipsis !important;
+}
+
+.kgEPYv {
+  min-height: 38px !important;
+}
+.bynhzm {
+  min-height: 38px !important;
+}
+.nauIv {
+  max-height: 500px !important;
+}
+
+.navbar-expanded {
+  width: 20%; /* Adjust the width as needed */
+  /* transition: width 0.3s; */
+}
+
+.navbar-collapsed {
+  width: 5%; /* Adjust the width as needed */
+  /* transition: width 0.3s; Add a smooth transition effect */
+}
+
+.pro-inner-list-item {
+  background-color: white !important;
+}
+
+.modelbg {
+  background-color: rgb(161, 157, 157) !important;
+}
+.wrapper {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  justify-items: baseline !important;
+}
+.scrollable-table .rdt_TableBody {
+  max-height: 50px !important; /* Set the maximum height you desire */
+  overflow-y: auto !important;
+}
+.scrollable-container {
+  max-height: 86vh !important; /* Set the maximum height you desire */
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+.scrollable-container1 {
+  max-height: 85vh !important; /* Set-1: Set the maximum height you desire */
+  overflow-y: auto !important;
+  overflow-x: none !important;
+  z-index: -1 !important;
+}
+.scrollable-container2 {
+  max-height: 98vh !important; /* Set the maximum height you desire */
+  overflow-y: auto !important;
+  overflow-x: none !important;
+  z-index: -1 !important;
+}
+.ant-radio-button-wrapper.ant-radio-button-wrapper-checked::before {
+  content: "\2714" !important;
+  color: green !important;
+  position: absolute !important;
+  right: -30px !important;
+  background-color: transparent !important;
+}
+.ant-radio-button-wrapper.ant-radio-button-wrapper-checked:hover::before {
+  background-color: transparent !important;
+}
+
+.AddIcons {
+  margin-left: -9px !important;
+  float: right !important;
+  margin-top: "24px" !important;
+ 
+}
+::-webkit-scrollbar {
+  width: 5px !important; /* Width of the vertical scroll bar */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #eeeded !important; /* Color of the scroll thumb */
+}
+.pro-sidebar.collapsed
+  .pro-menu
+  > ul
+  > .pro-menu-item.pro-sub-menu
+  > .pro-inner-list-item
+  > .popper-inner {
+  max-height: 100vh !important;
+  overflow-y: auto !important;
+  background-color: #2b2b2b !important;
+  padding-left: 20px !important;
+  border-radius: 4px !important;
+  margin-top: 30% !important;
+}
+.navbar {
+  /* position: relative; */
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+.notifications .icon {
+  position: absolute !important;
+  height: 32px !important;
+  width: 29px !important;
+  box-sizing: border-box !important;
+  margin-left: 35px !important;
+}
+/* Changing the colour for Notification container */
+.notification {
+  display: flex !important;
+  background-color: white !important;
+  padding-left: 50px !important;
+  border-radius: 5px !important;
+  box-shadow: "0px 4px 8px rgba(0, 0, 0, 0.2)";
+}
+
+.notification-success {
+  border: 2px solid #4CAF50 !important;
+  color: #4CAF50 !important;
+}
+
+.notification-warning {
+  border: 2px solid #FFC107 !important;
+  color: #FFC107 !important;
+}
+
+.notification-error {
+  border: 2px solid #FF6700 !important;
+  color: #FF6700 !important;
+}
+
+.notification-message div {
+  color: black !important;
+}
+#MicroIframe {
+  width: 100% !important;
+  height: 80vh !important;
+  margin-top: 7% !important;
+}
+.custom-select-container {
+  position: relative !important;
+  display: inline-block !important;
+}
+
+.custom-select-input {
+  width: 140px !important;
+  padding: 5px !important;
+  border: 1px solid #ccc !important; /* Add border to mimic select */
+  border-radius: 4px !important; /* Add border-radius for rounded corners */
+  background-color: #fff !important; /* Set background color */
+  font-size: 16px !important; /* Set font size */
+}
+
+/* Add hover and focus styles */
+.custom-select-input:hover,
+.custom-select-input:focus {
+  border-color: #007bff !important; /* Change border color on hover and focus */
+  outline: none !important; /* Remove default outline on focus */
+}
+
+/* Example of additional styling to mimic dropdown arrow */
+.custom-select-arrow {
+  position: absolute !important;
+  top: 50% !important;
+  right: 10px !important;
+  transform: translateY(-50%) !important;
+  pointer-events: none !important; /* Prevent arrow from intercepting clicks */
+  /* Add arrow styles here */
+}
+.react-timer {
+  padding: 0rem !important;
+}
+/* making the status text as red color if the received status is No Activity Pending */
+.green-text {
+  color: green !important;
+}
+
+.rdt_TableHeadRow {
+  background-color: "e0f3f3" !important;
+  color: #666666 !important;
+  margin-bottom: 5px !important;
+  border-radius: 4px !important;
+  font-weight: bold !important;
+  min-width: 100% !important;
+  padding: 0px 2px !important;
+  min-height: 44px !important;
+  margin-top: 0px !important;
+}
+
+.rdt_TableRow {
+  background-color: "e0f3f3" !important;
+  color: #666666 !important;
+  margin-bottom: 5px !important;
+  border-radius: 4px !important;
+  box-shadow: 0px 3px 0px #fff !important;
+  padding: 0px 10px !important;
+}
+.cqpYMs{
+      padding-left: 13px !important;
+  padding: 0px 10px !important;
+    
+}
+.hwvhnR{
+  justify-content: none !important;
+}
+.No-Activity-Pending-text {
+  color: #28A745 !important; 
+}
+
+.Review-Rejected-text {
+  color: #e86b06 !important; 
+}
+
+.Incomplete-text {
+  color: #222222 !important;
+}
+
+.Review-Pending-text {
+  color: #007BFF !important; 
+}
+.custom-time-picker {
+  width: 120px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: border-color 0.2s ease-in-out;
+}
+
+.custom-time-picker:focus-within {
+  border-color: #0d6efd;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(13,110,253,.25);
+}
+
+.react-time-picker__wrapper {
+  border: none !important;
+}
+
+.react-time-picker__inputGroup__input {
+  padding: 4px;
+  text-align: center;
+  font-weight: 500;
+  color: #333;
+}
+/* .rs-picker-popup {
+  position: fixed !important;
+  z-index: 2000 !important;
+} */

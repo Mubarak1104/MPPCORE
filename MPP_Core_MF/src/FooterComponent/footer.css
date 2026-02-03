@@ -1,0 +1,18 @@
+.footer{
+    margin-top: 0.5rem;
+    /* padding: 0.5rem; */
+    background-color: #e9ecefab;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  
+  .footerp {
+    text-align: center !important; 
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+}

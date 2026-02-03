@@ -1,0 +1,12 @@
+/* src/components/Footer.css */
+.footer {
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 250px;
+    right: 0;
+    /* box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1); */
+  }
+  /* Footer styling */
+

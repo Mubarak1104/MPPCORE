@@ -1,0 +1,28 @@
+.active-activity-btn{
+    border-radius: 5px !important;
+    max-width: 100px;
+    height: 30px;
+    text-align: center;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    color: black !important;
+}
+
+.activity-btn{
+    border-radius: 5px !important;
+    max-width: 100px;
+    min-width: 100px;
+    height: 30px;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    color: black !important;
+}
+
+.description-editor .ql-editor {
+  min-height: 200px;
+}
+.comment-editor .ql-editor {
+  min-height: 100px; 
+}

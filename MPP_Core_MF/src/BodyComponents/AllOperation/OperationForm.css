@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    /* padding: 20px; */
+  }
+  
+  .container {
+    background-color: #fff;
+  /* padding: 20px;   */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: auto;
+    max-width: 80%;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .search-input {
+    width: 40%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .search-btn,
+  .add-btn {
+    padding: 8px 16px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .search-btn {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .add-btn {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .preview-btn,
+  .action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .preview-btn:hover,
+  .action-btn:hover {
+    color: #007bff;
+  }
+  
+  /* Custom DataTable Styles */
+  .data-table {
+    --row-background-color: #e0f3f3; /* Light blue color */
+    --row-text-color: #003366; /* Dark blue text */
+  }
+  
+  .data-table-row {
+    background-color: var(--row-background-color) !important;
+    color: var(--row-text-color) !important;
+  }
+  
+  .data-table-row:hover {
+    background-color: var(--row-background-color) !important; /* Prevent hover color change */
+  }
+  
+  .data-table-row:active {
+    background-color: var(--row-background-color) !important; /* Prevent active color change */
+  }
+
+/* Ticket Management */
+.tms-ticket-buttoncards{
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width:80px;
+  height:80px;
+  text-align: center;
+  border-radius: 5px;
+
+  .icon{
+    width:40px; 
+    height:40px;
+    color: white;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+}
+
+.tms-table-icons {
+  display: flex;
+  background-color: #e0f3f3;
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+  justify-content: center;
+  align-items: center;
+}
+.custom-status-text {
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 5px;
+  margin-bottom: 0px !important;
+}
